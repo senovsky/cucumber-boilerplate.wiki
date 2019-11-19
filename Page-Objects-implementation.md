@@ -10,3 +10,5 @@ Tracking progress of Page Objects implementation via variables in .feature files
 - [ ] there can be more than one variable on one line
 - [ ] there is no warning that parsed .feature files are missing on first run
 - [ ] hover over variable hints the variable key in `pageObjects.json`, Ctrl + click redirects to it
+- [ ] stop tests execution if a variable isn't found in `pageObjects.json`
+- [ ] inject /parsed into specs in wdio.conf.js?
