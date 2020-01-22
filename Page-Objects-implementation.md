@@ -4,7 +4,7 @@ Tracking progress of Page Objects implementation via variables in .feature files
 - [x] .feature files are parsed into sub-folder `parsed` in the `features` folder
 - [x] the sub-folder `parsed` contains the same folder structure like the `features` folder
 - [x] the `features` folder contains `pageObjects.json` with key-value pairs of variables and strings to be put in their place
-- [x] onPrepare hook in wdio.conf.js uses parser function to parse the .feature files
+- [x] parsing doesn't happen in onPrepare hook in wdio.conf.js, but in "npm test" command (due to conflict with selenium-standalone in onPrepare hook)
 - [x] make sure keys in `pageObjects.json` can be defined only once
 - [ ] parser function is code-reviewed by experienced developer
 - [x] there can be more than one variable on one line
